@@ -25,6 +25,14 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 - **Actions Lists:** Occasional CYOA-style suggestions, including options that are completely stupid.
 - **Optional HTML/regex interfaces:** Battle screens, player status, NPC profiles, scene information, location discoveries, news, and world activity.
 
+## ⚙️ Engine Edition (new)
+
+**VOHAD v4 Engine - needs VOHAD Companion.json** is a separate version of the preset for the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
+
+- Import this preset instead of the classic one, then enable **Combat Engine** in **Extensions → VOHAD Companion**.
+- Don't use the battle-screen regex scripts with it; the extension draws the HUD.
+- The classic preset is unchanged and still works without the extension.
+
 ## 🚀 Getting Started
 
 1. Open **SillyTavern** and import the VOHD preset `.json` using its preset import option.
