@@ -899,6 +899,20 @@
             "forbid_overrides": false
         },
         {
+            "identifier": "vohd-rule-companion-trackers",
+            "name": "🛰️ World Trackers by VOHAD Companion (turn the 3 sheet prompts off)",
+            "role": "system",
+            "content": "## Rule: world trackers (VOHAD Companion)\nThe VOHAD Companion extension's **World Trackers** keep the scene, A-Life, NPC, location and news sheets with a separate AI call and show them to the player in their own panel.\n* Never write hidden sheets (`**scene**`, `**a-life**`, `**npc**`, `**location**`, `**news**`), even where another rule asks for them. Open non-combat replies straight with narration.\n* The `[VOHAD WORLD]` block holds the current scene, world activity and known NPCs: stay consistent with its places, times, NPC personalities and news, and keep the world moving on and off-screen as the A-Life rules describe.\n* Turn this on together with **World Trackers** in Extensions → VOHAD Companion, and turn off **Scene Sheet**, **A-Life World Tracker** and **NPC, Location & News Sheets**.",
+            "system_prompt": false,
+            "enabled": false,
+            "marker": false,
+            "injection_position": 0,
+            "injection_depth": 4,
+            "injection_order": 100,
+            "injection_trigger": [],
+            "forbid_overrides": false
+        },
+        {
             "identifier": "245d1141-bf96-4f88-ae2b-f8a4218ae9ae",
             "name": "❤️ CYOA Suggested Actions ❤️",
             "role": "system",
@@ -1601,6 +1615,10 @@
                 {
                     "identifier": "vohd-rule-extra-sheets",
                     "enabled": true
+                },
+                {
+                    "identifier": "vohd-rule-companion-trackers",
+                    "enabled": false
                 },
                 {
                     "identifier": "245d1141-bf96-4f88-ae2b-f8a4218ae9ae",
