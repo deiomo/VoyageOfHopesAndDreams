@@ -1,5 +1,8 @@
 # Checkout the latest Reddit post
+https://www.reddit.com/r/SillyTavernAI/comments/1yi3ga4/preset_update_voyage_of_hopes_and_dreams_v4/
 
+# Check out the Companion Extension!
+https://github.com/deiomo/VOHADCompanion
 
 # ❤️ Voyage Of Hopes and Dreams
 
