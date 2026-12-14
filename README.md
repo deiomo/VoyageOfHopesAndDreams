@@ -27,11 +27,12 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 
 ## ⚙️ Engine Edition (new)
 
-**VOHAD v4 Engine - needs VOHAD Companion.json** is a separate version of the preset for the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
+**VOHAD v4 Fancy Version (NEEDS VOHAD COMPANION).json** is a separate version of the preset for the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
 
 - Import this preset instead of the classic one, then enable **Combat Engine** in **Extensions → VOHAD Companion**.
 - Don't use the battle-screen regex scripts with it; the extension draws the HUD.
-- The classic preset is unchanged and still works without the extension.
+- **World Trackers (optional):** if your model struggles to write the scene, A-Life, NPC, location and news sheets, enable **World Trackers** in the extension. A separate AI call (it can use a cheaper model) keeps them in a scene bar and a codex instead. In the preset, turn off **Scene Sheet**, **A-Life World Tracker** and **NPC, Location & News Sheets**, and turn on **🛰️ World Trackers by VOHAD Companion**.
+- The basic preset (**VOHAD v4 Standalone Basic.json**) is unchanged and still works without the extension.
 
 ## 🚀 Getting Started
 
