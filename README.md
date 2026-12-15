@@ -18,6 +18,14 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 
 > **Status: Playable WIP.** The core experience is ready to try, but some features still need polishing. Feedback is welcome!
 
+## 📋 Requirements
+
+- **SillyTavern 1.19.1 or newer.** Tested on 1.19.1. Older versions are untested.
+- **Chat Completion API.** Text Completion is not supported.
+- **Standalone Basic:** nothing else.
+- **Fancy:** [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on. Without the extension, Fancy does not work.
+- **A model that follows long instructions.** The preset is about 8k tokens before your chat.
+
 ## ✨ What's Inside?
 
 - **Undertale/Deltarune-inspired combat:** FIGHT, ACT, ITEM, MERCY, and alternating PLAYER/DEFENSE phases.
@@ -163,10 +171,19 @@ The interfaces are primarily **display-only**. Expanding a menu shows informatio
 
 ## ⚠️ Known Limitations / Work in Progress
 
-- **Combat currently targets 1-vs-many encounters.** Companions may not receive their own commands or turns consistently. A Deltarune-style controllable party system is planned for a future update.
-- **The AI is the game engine.** Combat outcomes, inventory, MERCY percentages, HP, and other persistent details are interpreted and tracked by the model. Mistakes and inconsistencies can happen.
-- **Visuals require setup.** The HTML/regex interfaces may need to be imported separately, and compatibility can depend on SillyTavern configuration.
-- **This is still being polished.** Balance, turn consistency, and tracker behavior are all open to improvement.
+**Standalone Basic (no extension)**
+- **The AI is the game engine.** It tracks HP, MERCY, items and LV itself, and it makes mistakes.
+- **Combat is built for one player against many enemies.** Companions don't reliably get their own turns.
+- **The visual interfaces need the Regex scripts.** The preset alone shows plain text.
+
+**Fancy + VOHAD Companion**
+- **The engine tracks HP, MERCY, items, gold, LV and party turns in code.** Every companion gets a turn, and the AI can't lose track of the numbers.
+- **The AI still decides some things:** what happens in the story, how well an action or defense works, which enemies appear, and what items do. A weak model makes weak calls there.
+- **The AI must write small hidden tags at the end of each reply.** If it skips or mangles one, the engine ignores the tag and notes it under the reply. Fix the state with `/vohad` commands, or swipe.
+- **Mostly tested with a scripted test AI.** Real models vary. If something breaks, use **Copy debug info** in the extension and include the report in your bug report.
+
+**Both**
+- **Balance is still being tuned.**
 
 If you run into bugs or have ideas, feel free to share feedback!
 
