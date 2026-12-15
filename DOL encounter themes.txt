@@ -1,0 +1,50 @@
+# Encounter themes for the Horny Enemies / DOL mode prompt in the Fancy preset.
+# Paste this whole file into VOHAD Companion → Random Encounters → Encounter themes
+# (lines starting with # are ignored),
+# and tick "Pick the foe's gender". One theme per line; "x25" at the end is its weight.
+# Edit freely: remove what you don't want, add your own, change the weights.
+
+public masturbation
+pissplay / watersports
+scat / coprophilia
+voyeurism / exhibitionism
+upskirting / panty thief
+fart fetish / eproctophilia
+smell / musk fetish
+foot fetish / foot worship
+armpit fetish
+bondage / restraint
+public humiliation
+forced stripping / clothes ripping
+hypnosis / mind control
+aphrodisiac / drugging
+tentacles / slime
+groping / chikan
+lactation / breast milk
+breeding / impregnation
+creampie / bukkake
+facesitting / smothering
+spitting / saliva play
+rimming / anal play
+oral fixation / facefucking
+size difference / giantess
+pet play / collar and leash
+tickle torture
+overstimulation / forced orgasm
+body worship
+sweat / licking
+inflation / belly play
+transformation / TF
+genderbend / feminization
+parasite / oviposition
+monster / beast lust
+gangbang / outnumbered (5+ enemies but treat it as a singular entity for the battle)
+spanking / impact play
+choking / breath play
+dirty talk / verbal degradation
+chastity / denial
+edging
+frottage / grinding
+thighjob / paizuri
+invisible hands
+Vanilla / whatever you feel fits within context x28
