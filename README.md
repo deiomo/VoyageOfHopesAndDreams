@@ -14,7 +14,7 @@ Welcome to **Voyage Of Hopes and Dreams (VOHD)**, a preset built on **u/Kahvana'
 
 VOHD combines turn-based **FIGHT, ACT, ITEM, and MERCY** combat with Voyage's **A-Life** and **Nemesis** systems to make a living world where NPCs have lives of their own—and might challenge you to a fight because they don't like your shoes.
 
-It's intended to be **plug-and-play** and uses approximately **8k tokens** for its preset instructions, depending on your setup.
+It's intended to be **plug-and-play** and uses approximately **8k tokens** for its preset instructions, depending on your setup. With VOHAD Companion's combat engine, story replies skip the battle rules they don't need (about 2,400 tokens less).
 
 > **Status: Playable WIP.** The core experience is ready to try, but some features still need polishing. Feedback is welcome!
 
