@@ -35,6 +35,8 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 - Import this preset instead of the classic one, then enable **Combat Engine** in **Extensions → VOHAD Companion**.
 - Don't use the battle-screen regex scripts with it; the extension draws the HUD.
 - **World Trackers (optional):** if your model struggles to write the scene, A-Life, NPC, location and news sheets, enable **World Trackers** in the extension. A separate AI call (it can use a cheaper model) keeps them in a scene bar and a codex instead. In the preset, turn off **Scene Sheet**, **A-Life World Tracker** and **NPC, Location & News Sheets**, and turn on **🛰️ World Trackers by VOHAD Companion**.
+- **Random encounters** are rolled by the extension, not the AI: pick how often in **Extensions → VOHAD Companion → Random Encounters** (Normal, Fight anywhere, Chaos or Custom). The AI is only told to start a fight when the roll hits, so it can't skip or invent encounter rolls, and there's a short rest after each fight. Fights NPCs start for their own reasons still happen any time. The Fancy preset's single **⚔️ Encounters** prompt replaces the three frequency toggles.
+- **Horny Enemies / DOL mode:** the theme and the foe's gender are rolled once per random encounter and kept for the whole fight (they used to change every reply). Paste [`DOL encounter themes.txt`](DOL%20encounter%20themes.txt) into **Random Encounters → Encounter themes**, tick **Pick the foe's gender**, and turn on **No game over on party wipe**. **Check my setup** in the extension reminds you of each step.
 - The basic preset (**VOHAD v4 Standalone Basic.json**) is unchanged and still works without the extension.
 
 ## 🚀 Getting Started
@@ -42,7 +44,7 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 1. Open **SillyTavern** and import the VOHD preset `.json` using its preset import option.
 2. Select VOHD as your active preset and start an adventure with your preferred character and scenario.
 3. Optionally import the accompanying **Regex** scripts through **Extensions → Regex** to enable the RPG-style visual interfaces.
-4. Choose your preferred encounter-frequency toggle. **Frequent** is the intended default.
+4. Choose your preferred encounter-frequency toggle. **Frequent** is the intended default. (In the Fancy preset, encounter frequency is set in VOHAD Companion instead.)
 5. Start playing!
 
 **Note:** The preset controls the AI's behavior. The visual interface scripts are a separate display layer; importing the preset JSON alone may not enable the HTML panels. The exact setup depends on the files included with the release.

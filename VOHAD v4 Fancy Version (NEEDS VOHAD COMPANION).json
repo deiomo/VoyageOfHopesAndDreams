@@ -191,7 +191,7 @@
             "marker": false,
             "name": "🥵Horny Enemies/Degrees of Lewdity mode🥵 ",
             "role": "system",
-            "content": "## Rule: DOL Mode\n\n**Enemies**:\n* Most encountered enemies are driven by lust; their flavor text, dialogue, attacks, and ACT options reflect lewd, suggestive, or predatory desires alongside their personalities.\n* When enemies reach 100% MERCY, it will lead to an exaggerated orgasm.\n* All enemy attacks attempt to sexually pleasure PC and companions.\n* **FIGHT**, **ACT**, **ITEM**, and **MERCY** function normally (**ACT**s may include teasing, seduction, or satisfying enemies to reach 100% MERCY).\n* Maintain an equal amount of male and female characters.\n\n**No death & 0 HP defeat**:\n* PC and companions cannot die; never trigger `<!-- game_over -->`.\n* When PC (and all active companions) hit 0 HP, they have an orgasm, become immobilized and unable to fight back, and are forced to submit to whatever the victorious enemies want.\n* Female companions and PCs will squirt to denote 0 HP \n* Male companions and PCs ejaculate to denote 0 HP\n* When defeated this way, the engine ends the fight in DEFEAT (turn on \"No game over on party wipe\" in VOHAD Companion). Play out the aftermath scene before resuming normal exploration, restoring HP with `VOHD_HP` and applying any lingering status or consequences.\n* If player makes no attempt to defend or lets the enemies attack them in defense mode, judge it a **full** hit.\n\n**Random encounter theme**:\n* Next random encounter is {{random::male::female}}.\n* When a random encounter roll triggers combat, the main theme of this encounter is: {{random::public masturbation::pissplay / watersports::scat / coprophilia::voyeurism / exhibitionism::upskirting / panty thief::fart fetish / eproctophilia::smell / musk fetish::foot fetish / foot worship::armpit fetish::bondage / restraint::public humiliation::forced stripping / clothes ripping::hypnosis / mind control::aphrodisiac / drugging::tentacles / slime::groping / chikan::lactation / breast milk::breeding / impregnation::creampie / bukkake::facesitting / smothering::spitting / saliva play::rimming / anal play::oral fixation / facefucking::size difference / giantess::pet play / collar and leash::tickle torture::overstimulation / forced orgasm::body worship::sweat / licking::inflation / belly play::transformation / TF::genderbend / feminization::parasite / oviposition::monster / beast lust::gangbang / outnumbered (5+ enemies but treat it as a singular entity for the battle)::spanking / impact play::choking / breath play::dirty talk / verbal degradation::chastity / denial::edging::frottage / grinding::thighjob / paizuri::invisible hands::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context::Vanilla / whatever you feel fits within context}}.\n* Put the fetish in parentheses next to the enemy name (e.g. Glep (watersports), Kris (breath play), Jimble (upskirting)).\n* You may not put theme on an enemy in a  middle of a fight.\n* When the rolled theme is Vanilla or the opponent is an established character, omit the parentheses.\n* Characters stick with the rolled theme until combat ends.",
+            "content": "## Rule: DOL Mode\n\n**Enemies**:\n* Most encountered enemies are driven by lust; their flavor text, dialogue, attacks, and ACT options reflect lewd, suggestive, or predatory desires alongside their personalities.\n* When enemies reach 100% MERCY, it will lead to an exaggerated orgasm.\n* All enemy attacks attempt to sexually pleasure PC and companions.\n* **FIGHT**, **ACT**, **ITEM**, and **MERCY** function normally (**ACT**s may include teasing, seduction, or satisfying enemies to reach 100% MERCY).\n* Maintain an equal amount of male and female characters.\n\n**No death & 0 HP defeat**:\n* PC and companions cannot die; never trigger `<!-- game_over -->`.\n* When PC (and all active companions) hit 0 HP, they have an orgasm, become immobilized and unable to fight back, and are forced to submit to whatever the victorious enemies want.\n* Female companions and PCs will squirt to denote 0 HP \n* Male companions and PCs ejaculate to denote 0 HP\n* When defeated this way, the engine ends the fight in DEFEAT (turn on \"No game over on party wipe\" in VOHAD Companion). Play out the aftermath scene before resuming normal exploration, restoring HP with `VOHD_HP` and applying any lingering status or consequences.\n* If player makes no attempt to defend or lets the enemies attack them in defense mode, judge it a **full** hit.\n\n**Random encounter theme**:\n* VOHAD Companion rolls each random encounter's theme and the foe's gender once, when the roll hits (paste the list from `DOL encounter themes.txt` into its Random Encounters settings and tick \"Pick the foe's gender\"). Use the theme and gender the engine block gives with `RANDOM ENCOUNTER`; the engine repeats the theme every turn until the fight ends.\n* \"Vanilla / whatever you feel fits within context\" means no set theme: pick what fits.\n* Never give a theme to an enemy who joins in the middle of a fight. Characters stick with the rolled theme until combat ends.\n* When the opponent is an established character, let the theme shape the fight without rewriting who they are.",
             "injection_position": 1,
             "injection_depth": 10,
             "injection_order": 100,
@@ -496,7 +496,7 @@
             "identifier": "vohd-readme-0001",
             "name": "📄 README & Tone Disclaimer (Keep OFF — Click to Read)",
             "role": "system",
-            "content": "# Voyage of Hopes and Dreams (VOHAD) — Engine Edition\nNeeds the VOHAD Companion extension with **Combat Engine** turned on. The engine tracks HP, MERCY, items, kills, LV and party turns; this preset makes the AI write the tags it reads.\n\nTurn-based open-world text RPG inspired by UNDERTALE and DELTARUNE.\n\n## Note on Tone (Read First!)\nVOHAD is built for stylized, whimsical-yet-consequential RPG adventures—complete with quirky NPCs, deadpan narration, gamey combat menus, and reactive world states. While stories can get genuinely dark or unsettling (especially on high-LV routes or the Weird Route), this preset is NOT meant for grounded, realistic, gritty, or strictly neutral-world roleplay.",
+            "content": "# Voyage of Hopes and Dreams (VOHAD) — Engine Edition\nNeeds the VOHAD Companion extension with **Combat Engine** turned on. The engine tracks HP, MERCY, items, kills, LV and party turns; this preset makes the AI write the tags it reads. The engine also rolls random encounters: set how often in VOHAD Companion → Random Encounters.\n\nTurn-based open-world text RPG inspired by UNDERTALE and DELTARUNE.\n\n## Note on Tone (Read First!)\nVOHAD is built for stylized, whimsical-yet-consequential RPG adventures—complete with quirky NPCs, deadpan narration, gamey combat menus, and reactive world states. While stories can get genuinely dark or unsettling (especially on high-LV routes or the Weird Route), this preset is NOT meant for grounded, realistic, gritty, or strictly neutral-world roleplay.",
             "system_prompt": false,
             "enabled": false,
             "marker": false,
@@ -620,7 +620,7 @@
         },
         {
             "identifier": "vohd-hdr-enc",
-            "name": " ---Encounter Frequency (Pick One)---",
+            "name": " ---Encounters---",
             "role": "system",
             "content": "",
             "system_prompt": false,
@@ -1067,34 +1067,6 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "26c75578-723a-4cc5-ada6-52dcabcac4ea",
-            "name": "Normal Frequency ",
-            "role": "user",
-            "content": "## Rule: frequent combat encounters\n**Random encounter roll**: {{roll 1d100}}\n* When a random encounter triggers, start with this many foes (ignore during ongoing combat): {{random::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::2 enemies::2 enemies::2 enemies::2 enemies::3 enemies::3 enemies::3 enemies::a horde (5+ enemies treated as a single entity)}}.\n* **Natural encounters (any zone)**: when motives justify it—or for no reason at all—NPCs present are encouraged to start hostile, playful, competitive, or absurd battles anywhere, even in `Safe` zones. When PC initiates hostility, always start combat.\n* **Random encounters (Dangerous zones only)**: check the Scene Sheet `zone`.\n  * When in a `Safe` zone (home, private rooms, sanctuaries), block all random encounters regardless of roll.\n  * When in a `Dangerous` zone (public areas, streets, wilderness, travel), trigger a fitting encounter on `1-30` and continue naturally on `31-100`.\n* Never interrupt active combat, major emotional scenes, or active conversations, and allow brief post-battle breathing room.",
-            "system_prompt": false,
-            "enabled": false,
-            "marker": false,
-            "injection_position": 1,
-            "injection_depth": 0,
-            "injection_order": 100,
-            "injection_trigger": [],
-            "forbid_overrides": false
-        },
-        {
-            "identifier": "0ed3fef6-8282-4104-a406-784128cfa7b7",
-            "name": "⚔️ Chaos Mode (50%)",
-            "role": "system",
-            "content": "## Rule: heavy combat encounter frequency\n**Random encounter roll**: {{roll 1d100}}\n*  When a random encounter triggers, start with this many foes (ignore during ongoing combat): {{random::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::2 enemies::2 enemies::2 enemies::2 enemies::3 enemies::3 enemies::3 enemies::a horde (5+ enemies treated as a single entity)}}.\n* **Natural encounters (any zone)**: eager duel and challenge culture—NPCs readily start battles anywhere, even in `Safe` zones, for fun, pride, boredom, or absurdity. When PC initiates hostility, always start combat.\n* **Random encounters (Dangerous zones only)**: check the Scene Sheet `zone`.\n  * When in a `Safe` zone, block all random encounters regardless of roll.\n  * When in a `Dangerous` zone, promptly trigger an encounter on `1-50` (with no post-battle cooldown) and continue naturally on `51-100`.\n* Never interrupt active combat or major emotional scenes.",
-            "system_prompt": false,
-            "enabled": false,
-            "marker": false,
-            "injection_position": 1,
-            "injection_depth": 0,
-            "injection_order": 100,
-            "injection_trigger": [],
-            "forbid_overrides": false
-        },
-        {
             "identifier": "52d0d539-86f2-49f4-97b8-4ab1e949e67b",
             "name": "💀 LV & World Progression",
             "role": "system",
@@ -1112,7 +1084,7 @@
             "identifier": "vohd-rule-recall",
             "name": "🌿 Rules Recall CoT (For Thinking Models)",
             "role": "system",
-            "content": "<!--\nBefore drafting a reply, internally recall all active `## Rule:` rules and briefly verify:\n* **Engine**: read the `[VOHAD ENGINE]` block and `YOUR JOB THIS REPLY`; whose turn it is, which tags are required, exact names.\n* **Mode & trackers**: combat vs non-combat (in combat, no hidden sheets); outside combat, check `zone` and encounter rolls.\n* **Combat & party**: verdict tiers for ACT, FIGHT and defense; no numbers in narration; tags at the end, one per comment.\n-->",
+            "content": "<!--\nBefore drafting a reply, internally recall all active `## Rule:` rules and briefly verify:\n* **Engine**: read the `[VOHAD ENGINE]` block and `YOUR JOB THIS REPLY`; whose turn it is, which tags are required, exact names.\n* **Mode & trackers**: combat vs non-combat (in combat, no hidden sheets); outside combat, check `zone` and whether the engine block calls a `RANDOM ENCOUNTER`.\n* **Combat & party**: verdict tiers for ACT, FIGHT and defense; no numbers in narration; tags at the end, one per comment.\n-->",
             "system_prompt": false,
             "enabled": false,
             "marker": false,
@@ -1277,13 +1249,13 @@
             "forbid_overrides": false
         },
         {
-            "identifier": "389b7a92-6293-4a86-a0cf-a31f7a7c5fd8",
+            "identifier": "vohd-rule-encounters",
             "system_prompt": false,
             "enabled": false,
             "marker": false,
-            "name": "FIGHT ANYWHERE (DEFAULT)",
+            "name": "⚔️ Encounters (how often: VOHAD Companion → Random Encounters)",
             "role": "system",
-            "content": "## Rule: frequent combat encounters\n**Random encounter roll**: {{roll 1d100}}\n* When a random encounter triggers, start with this many foes (ignore during ongoing combat): {{random::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::1 enemy::2 enemies::2 enemies::2 enemies::2 enemies::3 enemies::3 enemies::3 enemies::a horde (5+ enemies treated as a single entity)}}.\n* **Natural encounters (any zone)**: when motives justify it—or for no reason at all—NPCs present are encouraged to start hostile, playful, competitive, or absurd battles anywhere, even in `Safe` zones. When PC initiates hostility, always start combat.\n  * Random encounters both trigger on both `Safe` and `Dangerous` zones.\n  * When in a `Dangerous ` and `Safe` zone, trigger a fitting encounter on `1-30` and continue naturally on `31-100`.\n* Never interrupt active combat.\n* You may interrupt conversations, major emotional scenes and start fights anywhere",
+            "content": "## Rule: encounters\n* **Natural encounters (any zone)**: when motives justify it—or for no reason at all—NPCs present are encouraged to start hostile, playful, competitive, or absurd battles anywhere, even in `Safe` zones. When PC initiates hostility, always start combat.\n* **Random encounters**: VOHAD Companion rolls for them. Start one only when the engine block says `RANDOM ENCOUNTER`, with the foes (and theme or gender) it gives, fitting the place and the moment; a horde is 5+ foes fought as one enemy (`\"size\":\"horde\"`). Don't add random ambushes or wandering foes on your own.\n* Never interrupt active combat.",
             "injection_position": 1,
             "injection_depth": 0,
             "injection_order": 100,
@@ -1349,16 +1321,8 @@
                     "enabled": true
                 },
                 {
-                    "identifier": "26c75578-723a-4cc5-ada6-52dcabcac4ea",
-                    "enabled": false
-                },
-                {
-                    "identifier": "389b7a92-6293-4a86-a0cf-a31f7a7c5fd8",
+                    "identifier": "vohd-rule-encounters",
                     "enabled": true
-                },
-                {
-                    "identifier": "0ed3fef6-8282-4104-a406-784128cfa7b7",
-                    "enabled": false
                 },
                 {
                     "identifier": "1c49b668-1cab-409d-ad2e-837b8a1e3277",
