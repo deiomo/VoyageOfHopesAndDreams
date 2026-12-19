@@ -14,7 +14,7 @@ Welcome to **Voyage Of Hopes and Dreams (VOHD)**, a preset built on **u/Kahvana'
 
 VOHD combines turn-based **FIGHT, ACT, ITEM, and MERCY** combat with Voyage's **A-Life** and **Nemesis** systems to make a living world where NPCs have lives of their own—and might challenge you to a fight because they don't like your shoes.
 
-It's intended to be **plug-and-play** and uses approximately **8k tokens** for its preset instructions, depending on your setup. With VOHAD Companion's combat engine, story replies skip the battle rules they don't need (about 2,400 tokens less).
+With the latest **VOHAD V5** preset and **VOHAD Companion**, the model gets the rules for the current turn and LV. Exploration keeps the examples needed to open a fight. Battles skip story choices and hidden sheet templates. Attack and defense turns share guidance on difficulty and repeated moves.
 
 > **Status: Playable WIP.** The core experience is ready to try, but some features still need polishing. Feedback is welcome!
 
@@ -24,7 +24,7 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 - **Chat Completion API.** Text Completion is not supported.
 - **Standalone Basic:** nothing else.
 - **VOHAD V5** requires [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on.
-- **A model that follows long instructions.** The preset is about 8k tokens before your chat.
+- **A model that follows long instructions.** Allow room for the preset, character, world info and chat history. The exact token count depends on your model and enabled prompts.
 
 ## ✨ What's Inside?
 
@@ -40,11 +40,13 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 
 [**VOHAD V5.json**](./VOHAD%20V5.json) uses the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
 
+Update Companion and re-import **VOHAD V5.json** to use the latest filters. **Send only the rules each reply needs** is on by default under **Combat Engine**. Turn it off to send all enabled rules.
+
 - Import this preset instead of the classic one, then enable **Combat Engine** in **Extensions → VOHAD Companion**.
 - Don't use the battle-screen regex scripts with it; the extension draws the HUD.
 - **World Trackers (optional):** if your model struggles to write the scene, A-Life, NPC, location and news sheets, enable **World Trackers** in the extension. A separate AI call (it can use a cheaper model) keeps them in a scene bar and a codex instead. In the preset, turn off **Scene Sheet**, **A-Life World Tracker** and **NPC, Location & News Sheets**, and turn on **🛰️ World Trackers by VOHAD Companion**.
 - **Random encounters** are rolled by the extension, not the AI: pick how often in **Extensions → VOHAD Companion → Random Encounters** (Normal, Fight anywhere, Chaos or Custom). The AI is only told to start a fight when the roll hits, so it can't skip or invent encounter rolls, and there's a short rest after each fight. Fights NPCs start for their own reasons still happen any time. The VOHAD V5 preset's single **⚔️ Encounters** prompt replaces the three frequency toggles.
-- **Story choices (optional):** turn on **❤️ CYOA Suggested Actions ❤️** and the AI sometimes ends a story reply with 5 numbered actions. VOHAD Companion shows them as buttons above the chat box, so one click sends your choice.
+- **Story choices** are optional. Enable **❤️ CYOA Suggested Actions ❤️** for five short actions after *What will you do?* in suitable story scenes. Click a button or enter your own action. World Trackers ignore unchosen suggestions.
 - **Horny Enemies / DOL mode:** the theme and the foe's gender are rolled once per random encounter and kept for the whole fight (they used to change every reply). Turn on **NSFW Battles (18+)** in the extension: the theme list is built in (untick any you don't want, or add your own), and a slider sets the male/female mix. Also turn on **No game over on party wipe**. **Check my setup** in the extension reminds you of each step.
 - The basic preset (**VOHAD v4 Standalone Basic.json**) is unchanged and still works without the extension.
 
