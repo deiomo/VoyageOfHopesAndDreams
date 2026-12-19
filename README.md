@@ -1,9 +1,6 @@
 # Checkout the latest Reddit post
 https://www.reddit.com/r/SillyTavernAI/comments/1yi3ga4/preset_update_voyage_of_hopes_and_dreams_v4/
 
-# Check out the Companion Extension!
-https://github.com/deiomo/VOHADCompanion
-
 # ❤️ Voyage Of Hopes and Dreams
 
 **A whimsical, Undertale/Deltarune-inspired RPG preset for [SillyTavern](https://github.com/SillyTavern/SillyTavern).**
@@ -14,16 +11,23 @@ Welcome to **Voyage Of Hopes and Dreams (VOHD)**, a preset built on **u/Kahvana'
 
 VOHD combines turn-based **FIGHT, ACT, ITEM, and MERCY** combat with Voyage's **A-Life** and **Nemesis** systems to make a living world where NPCs have lives of their own—and might challenge you to a fight because they don't like your shoes.
 
-With the latest **VOHAD V5** preset and **VOHAD Companion**, the model gets the rules for the current turn and LV. Exploration keeps the examples needed to open a fight. Battles skip story choices and hidden sheet templates. Attack and defense turns share guidance on difficulty and repeated moves.
+Both editions use Voyage MD, the expanded five battle classes, short optional story choices and individual party turns. In either edition, a successful SPARE removes the target before enemies attack.
 
 > **Status: Playable WIP.** The core experience is ready to try, but some features still need polishing. Feedback is welcome!
 
+## Choose your V5 preset
+
+| Preset | What you need | How it plays |
+| --- | --- | --- |
+| [**VOHAD V5 Standalone.json**](./VOHAD%20V5%20Standalone.json) | SillyTavern’s built-in Regex and the scripts bundled in the preset | Type actions in chat. The GM tracks the game in each reply and Regex displays the menus and sheets. |
+| [**VOHAD V5.json**](./VOHAD%20V5.json) | [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) with Combat Engine on | Use a clickable HUD. Companion calculates combat results and tracks the party. |
+
 ## 📋 Requirements
 
-- **SillyTavern 1.19.1 or newer.** Tested on 1.19.1. Older versions are untested.
+- **SillyTavern 1.19.1 or newer.**
 - **Chat Completion API.** Text Completion is not supported.
-- **Standalone Basic:** nothing else.
-- **VOHAD V5** requires [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on.
+- **VOHAD V5 Standalone** uses the included preset scripts and SillyTavern’s built-in roll and random macros. No separate game extension is required.
+- **VOHAD V5.json** requires [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on.
 - **A model that follows long instructions.** Allow room for the preset, character, world info and chat history. The exact token count depends on your model and enabled prompts.
 
 ## ✨ What's Inside?
@@ -36,7 +40,18 @@ With the latest **VOHAD V5** preset and **VOHAD Companion**, the model gets the 
 - **Actions Lists:** Occasional CYOA-style suggestions, including options that are completely stupid.
 - **Optional HTML/regex interfaces:** Battle screens, player status, NPC profiles, scene information, location discoveries, news, and world activity.
 
-## ⚙️ VOHAD V5
+## 🚀 Getting started with V5 Standalone
+
+1. Import [**VOHAD V5 Standalone.json**](./VOHAD%20V5%20Standalone.json) under Chat Completion presets and select it. This is the upgrade from v4 Standalone Basic.
+2. Allow the preset’s 25 bundled regexes when prompted. In **Extensions → Regex**, check that the preset scripts are enabled. Disable any duplicate global copies of the old battle and tracker regexes.
+3. If you have VOHAD Companion installed, switch it off for standalone play. Start a chat and type your action. Opening a menu reveals its contents. For suggested story actions, you can also type the choice number.
+4. Keep the PC sheet, combat screen formats and status rules enabled. Select one encounter frequency, or disable all three for story-driven encounters only.
+
+**Quick check.** In an ordinary scene you should see Player Status and the scene sheet. Challenge an NPC to a friendly duel to bring up the player menu. During defense, the incoming pattern, targets, remaining enemies and items should be visible. If you see raw `[CLASS]` and `[MENU]` fields, check the active preset and Regex permissions.
+
+**How state works.** The GM writes the numbers and resolves moves. Each battle screen carries HP, LV, kills, currency, gear, items and enemy MERCY. A result includes an updated PC sheet. The preset’s prompt-only regexes add LV and phase reminders from the previous GM reply, shorten older screens to their narration and remove old suggestion lists. These edits leave the visible chat intact.
+
+## ⚙️ Getting started with V5 and Companion
 
 [**VOHAD V5.json**](./VOHAD%20V5.json) uses the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
 
@@ -48,17 +63,7 @@ Update Companion and re-import **VOHAD V5.json** to use the latest filters. **Se
 - **Random encounters** are rolled by the extension, not the AI: pick how often in **Extensions → VOHAD Companion → Random Encounters** (Normal, Fight anywhere, Chaos or Custom). The AI is only told to start a fight when the roll hits, so it can't skip or invent encounter rolls, and there's a short rest after each fight. Fights NPCs start for their own reasons still happen any time. The VOHAD V5 preset's single **⚔️ Encounters** prompt replaces the three frequency toggles.
 - **Story choices** are optional. Enable **❤️ CYOA Suggested Actions ❤️** for five short actions after *What will you do?* in suitable story scenes. Click a button or enter your own action. World Trackers ignore unchosen suggestions.
 - **Horny Enemies / DOL mode:** the theme and the foe's gender are rolled once per random encounter and kept for the whole fight (they used to change every reply). Turn on **NSFW Battles (18+)** in the extension: the theme list is built in (untick any you don't want, or add your own), and a slider sets the male/female mix. Also turn on **No game over on party wipe**. **Check my setup** in the extension reminds you of each step.
-- The basic preset (**VOHAD v4 Standalone Basic.json**) is unchanged and still works without the extension.
-
-## 🚀 Getting Started
-
-1. Open **SillyTavern** and import `VOHAD V5.json` or `VOHAD v4 Standalone Basic.json` using its preset import option.
-2. Select the imported preset and start an adventure with your preferred character and scenario.
-3. Optionally import the accompanying **Regex** scripts through **Extensions → Regex** to enable the RPG-style visual interfaces.
-4. Choose your preferred encounter-frequency toggle. **Frequent** is the intended default. (In VOHAD V5, encounter frequency is set in VOHAD Companion instead.)
-5. Start playing!
-
-**Note:** The preset controls the AI's behavior. The visual interface scripts are a separate display layer; importing the preset JSON alone may not enable the HTML panels. The exact setup depends on the files included with the release.
+- For a game using only the preset’s regexes, choose **VOHAD V5 Standalone** above.
 
 ## ⚔️ Combat
 
@@ -66,17 +71,19 @@ Combat is a major part of VOHD, and an encounter doesn't automatically mean you'
 
 ### Encounter Frequency
 
-Choose **one** of these optional settings:
+In Standalone, choose one frequency in the prompt list. With Companion, use **Random Encounters** in its settings.
 
-| Mode | What to expect |
-| --- | --- |
-| **Balanced** | A mix of combat, exploration, conversations, and peaceful moments. |
-| **Frequent** *(default)* | Lots of battles, including silly and unexpected challenges. |
-| **Extremely Frequent** | Near-constant opportunities to fight, including rapid-fire absurd encounters. |
+| Mode | Roll | Where | Story replies before the next roll |
+| --- | --- | --- | --- |
+| **Normal Frequency** (default) | 30% | Dangerous zones | 2 |
+| **Fight Anywhere** | 30% | Safe or Dangerous zones | 1 |
+| **Chaos Mode** | 50% | Dangerous zones | 0 |
+
+A story fight can happen in any zone. A random roll never interrupts an active battle.
 
 ### PLAYER Phase
 
-On your turn, the combat menu offers four commands:
+On your turn, choose a command or use the surroundings listed under **ENV**.
 
 | Command | What it does |
 | --- | --- |
@@ -89,11 +96,12 @@ ACT options are **suggestions**, not a restricted command list. You're welcome t
 
 ### DEFENSE Phase
 
-After your action, surviving enemies get their turn. The PLAYER menu is replaced by **DEFENSE MODE**, offering:
+Once all conscious party members have acted, remaining enemies who can attack take their turn. The PLAYER menu is replaced by **DEFENSE MODE**, offering:
 
 - **DODGE** — avoid the incoming attack.
 - **BLOCK** — reduce or prevent damage.
 - **ITEM** — use an appropriate item defensively.
+- **ENV** — use the surroundings or take cover.
 
 You can describe *how* you defend. Success depends on plausibility, timing, the environment, and your character's abilities.
 
@@ -115,7 +123,7 @@ Winning grants **currency and a chance at items**, whether you use FIGHT or MERC
 
 ## ❤️ LV — Level of Violence
 
-LV isn't a traditional experience-point system. It increases when the PC causes **confirmed kills**, not when enemies are spared or nonlethally defeated.
+LV isn't a traditional experience-point system. It increases when the PC or a companion under their command causes **confirmed kills**, not when enemies are spared or nonlethally defeated.
 
 **Every 3 kills increases LV by 1.** LV never decreases.
 
@@ -128,7 +136,7 @@ As LV rises, the PC becomes stronger, but the world gradually changes. Whimsical
 | **5–8** | Tainted — darker narration and increasingly visible power. |
 | **9–12** | Dread — fear spreads; familiar places grow quieter. |
 | **13–19** | Desolation — a lonely, oppressive world. |
-| **20+** | **The Hollow World** — eerie silence and profound consequences. |
+| **20+** | **Genocide** — eerie silence and profound consequences. |
 
 High LV **does not force your character to act violently**. You can still show mercy or try to make amends, but what happened before doesn't simply vanish.
 
@@ -158,7 +166,7 @@ You're free to ignore every option and do something else. These are prompts for 
 
 ## 🖥️ Optional Visual Interfaces
 
-VOHD includes optional HTML/regex presentation for:
+The Standalone preset includes HTML and Regex displays for the following screens.
 
 - PLAYER, DEFENSE, and combat result screens
 - PC status, HP, LV, kills, currency, equipment, and inventory
@@ -173,10 +181,10 @@ The interfaces are primarily **display-only**. Expanding a menu shows informatio
 
 ## ⚠️ Known Limitations / Work in Progress
 
-**Standalone Basic (no extension)**
-- **The AI is the game engine.** It tracks HP, MERCY, items and LV itself, and it makes mistakes.
-- **Combat is built for one player against many enemies.** Companions don't reliably get their own turns.
-- **The visual interfaces need the Regex scripts.** The preset alone shows plain text.
+**VOHAD V5 Standalone**
+- The GM handles arithmetic, party turns and history. Check the latest screen if a long fight drifts. Correct mistakes in the original reply or regenerate it before continuing.
+- The regexes depend on consistent labels and section order. They can display state and add reminders, but the model can still miss a rule. Full reply templates stay in the preset for every phase.
+- Swiping can reroll dice. The standalone edition has no external save state or automatic replay of past calculations.
 
 **VOHAD V5 + VOHAD Companion**
 - **The engine tracks HP, MERCY, items, gold, LV and party turns in code.** Every companion gets a turn, and the AI can't lose track of the numbers.
