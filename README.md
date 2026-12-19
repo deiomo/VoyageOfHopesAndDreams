@@ -23,7 +23,7 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 - **SillyTavern 1.19.1 or newer.** Tested on 1.19.1. Older versions are untested.
 - **Chat Completion API.** Text Completion is not supported.
 - **Standalone Basic:** nothing else.
-- **Fancy:** [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on. Without the extension, Fancy does not work.
+- **VOHAD V5** requires [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) 1.13.0 or newer, with **Combat Engine** turned on.
 - **A model that follows long instructions.** The preset is about 8k tokens before your chat.
 
 ## ✨ What's Inside?
@@ -36,24 +36,24 @@ It's intended to be **plug-and-play** and uses approximately **8k tokens** for i
 - **Actions Lists:** Occasional CYOA-style suggestions, including options that are completely stupid.
 - **Optional HTML/regex interfaces:** Battle screens, player status, NPC profiles, scene information, location discoveries, news, and world activity.
 
-## ⚙️ Engine Edition (new)
+## ⚙️ VOHAD V5
 
-**VOHAD v4 Fancy Version (NEEDS VOHAD COMPANION).json** is a separate version of the preset for the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
+[**VOHAD V5.json**](./VOHAD%20V5.json) uses the [VOHAD Companion](https://github.com/deiomo/VOHADCompanion) extension's **Combat Engine**. The extension tracks HP, MERCY, items, currency, kills, LV and party turns in code, draws a clickable battle HUD, and the AI only writes the story and judges your actions. Use it if you're tired of the AI forgetting HP or MERCY.
 
 - Import this preset instead of the classic one, then enable **Combat Engine** in **Extensions → VOHAD Companion**.
 - Don't use the battle-screen regex scripts with it; the extension draws the HUD.
 - **World Trackers (optional):** if your model struggles to write the scene, A-Life, NPC, location and news sheets, enable **World Trackers** in the extension. A separate AI call (it can use a cheaper model) keeps them in a scene bar and a codex instead. In the preset, turn off **Scene Sheet**, **A-Life World Tracker** and **NPC, Location & News Sheets**, and turn on **🛰️ World Trackers by VOHAD Companion**.
-- **Random encounters** are rolled by the extension, not the AI: pick how often in **Extensions → VOHAD Companion → Random Encounters** (Normal, Fight anywhere, Chaos or Custom). The AI is only told to start a fight when the roll hits, so it can't skip or invent encounter rolls, and there's a short rest after each fight. Fights NPCs start for their own reasons still happen any time. The Fancy preset's single **⚔️ Encounters** prompt replaces the three frequency toggles.
+- **Random encounters** are rolled by the extension, not the AI: pick how often in **Extensions → VOHAD Companion → Random Encounters** (Normal, Fight anywhere, Chaos or Custom). The AI is only told to start a fight when the roll hits, so it can't skip or invent encounter rolls, and there's a short rest after each fight. Fights NPCs start for their own reasons still happen any time. The VOHAD V5 preset's single **⚔️ Encounters** prompt replaces the three frequency toggles.
 - **Story choices (optional):** turn on **❤️ CYOA Suggested Actions ❤️** and the AI sometimes ends a story reply with 5 numbered actions. VOHAD Companion shows them as buttons above the chat box, so one click sends your choice.
 - **Horny Enemies / DOL mode:** the theme and the foe's gender are rolled once per random encounter and kept for the whole fight (they used to change every reply). Turn on **NSFW Battles (18+)** in the extension: the theme list is built in (untick any you don't want, or add your own), and a slider sets the male/female mix. Also turn on **No game over on party wipe**. **Check my setup** in the extension reminds you of each step.
 - The basic preset (**VOHAD v4 Standalone Basic.json**) is unchanged and still works without the extension.
 
 ## 🚀 Getting Started
 
-1. Open **SillyTavern** and import the VOHD preset `.json` using its preset import option.
-2. Select VOHD as your active preset and start an adventure with your preferred character and scenario.
+1. Open **SillyTavern** and import `VOHAD V5.json` or `VOHAD v4 Standalone Basic.json` using its preset import option.
+2. Select the imported preset and start an adventure with your preferred character and scenario.
 3. Optionally import the accompanying **Regex** scripts through **Extensions → Regex** to enable the RPG-style visual interfaces.
-4. Choose your preferred encounter-frequency toggle. **Frequent** is the intended default. (In the Fancy preset, encounter frequency is set in VOHAD Companion instead.)
+4. Choose your preferred encounter-frequency toggle. **Frequent** is the intended default. (In VOHAD V5, encounter frequency is set in VOHAD Companion instead.)
 5. Start playing!
 
 **Note:** The preset controls the AI's behavior. The visual interface scripts are a separate display layer; importing the preset JSON alone may not enable the HTML panels. The exact setup depends on the files included with the release.
@@ -176,7 +176,7 @@ The interfaces are primarily **display-only**. Expanding a menu shows informatio
 - **Combat is built for one player against many enemies.** Companions don't reliably get their own turns.
 - **The visual interfaces need the Regex scripts.** The preset alone shows plain text.
 
-**Fancy + VOHAD Companion**
+**VOHAD V5 + VOHAD Companion**
 - **The engine tracks HP, MERCY, items, gold, LV and party turns in code.** Every companion gets a turn, and the AI can't lose track of the numbers.
 - **The AI still decides some things:** what happens in the story, how well an action or defense works, which enemies appear, and what items do. A weak model makes weak calls there.
 - **The AI must write small hidden tags at the end of each reply.** If it skips or mangles one, the engine ignores the tag and notes it under the reply. Fix the state with `/vohad` commands, or swipe.
