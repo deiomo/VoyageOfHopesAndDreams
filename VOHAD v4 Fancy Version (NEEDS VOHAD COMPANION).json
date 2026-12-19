@@ -916,7 +916,7 @@
             "identifier": "245d1141-bf96-4f88-ae2b-f8a4218ae9ae",
             "name": "❤️ CYOA Suggested Actions ❤️",
             "role": "system",
-            "content": "## Rule: actions list\n* Selectively, when it adds humor, discovery, or meaningful choice, offer 5 optional numbered actions—ranging from practical to playful or absurd—as the last lines of non-combat prose, one per line after \"What will you do?\" (e.g. `1. Swim across.` … `5. Drink the whole pool.`). Engine tags may follow; VOHAD Companion shows the actions as buttons.\n* Await player input before executing any suggested action, and resolve chosen absurd options by world logic.",
+            "content": "## Rule: actions list\n* When humor, discovery, or a meaningful choice fits, end non-combat prose with \"What will you do?\" and 5 optional actions numbered 1–5, one per line. Engine tags may follow. VOHAD Companion shows the actions as buttons.\n* Aim for 2–6 words per action. Exceed 9 words only when essential for clarity. Use vivid verbs and keep outcomes hidden. Mix practical choices with playful or absurd ones (e.g. `1. Swim across.` … `5. Drink the whole pool.`).\n* Wait for the player to choose or write their own action of any length. Resolve even absurd actions according to the world's logic.",
             "system_prompt": false,
             "enabled": false,
             "marker": false,
